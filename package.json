@@ -17,7 +17,7 @@
     "package": "set PSModulePath=&& powershell.exe -NoProfile -File scripts/package.ps1"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.65.1",
     "gifenc": "1.0.3"
   }
 }
